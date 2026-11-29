@@ -1,1 +1,1 @@
-# cc.meteormc.hmapro
+# HMA-Pro
